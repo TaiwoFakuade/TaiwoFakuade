@@ -30,7 +30,7 @@ I train, test, and align frontier AI models — across text, audio, image, and m
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ### Featured projects
-- **[ruminant-eval](https://github.com/TaiwoFakuade/ruminant-eval)** — AI evaluation for ruminant nutrition science: 54 golden-reference questions, dangerous-advice safety gate, deterministic numeric scoring, feed-trial ANOVA. 47 tests, v1.0.0, Streamlit dashboard.
+- **[ruminant-eval](https://github.com/TaiwoFakuade/ruminant-eval)** — AI evaluation for ruminant nutrition science: 54 golden-reference questions, dangerous-advice safety gate, deterministic numeric scoring, feed-trial ANOVA. 47 tests, v1.0.0. **[Live demo](https://ruminant-eval.streamlit.app/)**
 - **[llm-evaluation-lab](https://github.com/TaiwoFakuade/llm-evaluation-lab)** — LLM evaluation with rubric scoring, pairwise comparison, error classification, and Cohen's kappa. 8 tests, CI, benchmark report.
 - **[data-quality-auditor](https://github.com/TaiwoFakuade/data-quality-auditor)** — Audits annotation datasets against a JSON schema: missing labels, duplicate ids, invalid labels, bad timestamps, out-of-range scores, and annotator agreement. 10 tests, CI.
 - **[llm-red-teaming-toolkit](https://github.com/TaiwoFakuade/llm-red-teaming-toolkit)** — Red-teaming prompts with rubric scoring.
